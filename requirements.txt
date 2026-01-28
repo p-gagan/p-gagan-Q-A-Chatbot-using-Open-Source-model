@@ -1,0 +1,11 @@
+langchain-openai
+langchain
+python-dotenv
+langchain_community
+ipykernel
+langchain_core
+streamlit
+langchain-ollama
+langchain_groq
+langchain_huggingface
+
